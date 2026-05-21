@@ -329,3 +329,70 @@ button:hover {
     font-size: 18px;
     opacity: 0.85;
 }
+/* PROJECT GRID */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+
+    margin-top: 50px;
+}
+
+/* PROJECT CARD */
+.project-card {
+    background: rgba(255, 255, 255, 0.08);
+    padding: 25px;
+    border-radius: 18px;
+
+    backdrop-filter: blur(12px);
+
+    transition: 0.3s;
+
+    text-align: left;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0,255,255,0.2);
+}
+
+/* PROJECT TITLE */
+.project-card h2 {
+    margin-bottom: 10px;
+}
+
+/* BUTTONS */
+.project-buttons {
+    margin-top: 20px;
+
+    display: flex;
+    gap: 10px;
+}
+
+.project-buttons a {
+    text-decoration: none;
+
+    padding: 10px 15px;
+
+    border-radius: 10px;
+
+    font-size: 14px;
+
+    transition: 0.3s;
+}
+
+/* VIEW CODE */
+.project-buttons a:first-child {
+    background: cyan;
+    color: black;
+}
+
+/* LIVE DEMO */
+.project-buttons a:last-child {
+    border: 1px solid cyan;
+    color: cyan;
+}
+
+.project-buttons a:hover {
+    transform: scale(1.05);
+}
