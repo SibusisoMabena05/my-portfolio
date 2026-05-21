@@ -2,30 +2,97 @@
 <html lang="en">
 
 <head>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home</title>
 
+    <title>Sibusiso | Portfolio</title>
+
+    <!-- GOOGLE FONT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
+
 </head>
 
 <body>
 
-<nav class="navbar">
-    <a href="index.html">Home</a>
-    <a href="about.html">About</a>
-    <a href="skills.html">Skills</a>
-    <a href="projects.html">Projects</a>
-    <a href="contact.html">Contact</a>
-</nav>
+    <!-- NAVBAR -->
+    <nav class="navbar">
 
-<section class="section hero">
-    <h1>Sibusiso Mabena</h1>
-    <p>Frontend Developer • UI Designer • Student Developer</p>
-    <button onclick="hireMe()">Hire Me</button>
-</section>
+        <div class="logo">
+            Sibusiso.
+        </div>
 
-<script src="script.js"></script>
+        <div class="nav-links">
+
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="skills.html">Skills</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+
+        </div>
+
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <!-- LEFT -->
+        <div class="hero-text">
+
+            <p class="intro">
+                👋 HELLO, I'M
+            </p>
+
+            <h1>
+                Sibusiso Mabena
+            </h1>
+
+            <h2 class="gradient-text">
+                Frontend Developer & UI Designer
+            </h2>
+
+            <p class="description">
+
+                I create modern, responsive and visually engaging web experiences
+                focused on clean design and smooth interaction.
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <button>
+                    Hire Me
+                </button>
+
+                <a href="projects.html" class="secondary-btn">
+                    View Projects
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- RIGHT -->
+        <div class="hero-image">
+
+            <div class="image-circle">
+
+                <img src="profile.jpg" alt="Profile Image">
+
+            </div>
+
+        </div>
+
+    </section>
 
 </body>
+
 </html>
