@@ -1,18 +1,19 @@
-function revealOnScroll() {
-    const elements = document.querySelectorAll(".reveal");
+const revealElements = document.querySelectorAll(".reveal");
 
-    elements.forEach(el => {
-        const windowHeight = window.innerHeight;
-        const elementTop = el.getBoundingClientRect().top;
+const observer = new IntersectionObserver((entries) => {
 
-        if (elementTop < windowHeight - 100) {
-            el.classList.add("active");
+    entries.forEach((entry) => {
+
+        if (entry.isIntersecting) {
+            entry.target.classList.add("active");
         }
+
     });
-}
 
-// Run on scroll
-window.addEventListener("scroll", revealOnScroll);
+}, {
+    threshold: 0.15
+});
 
-// Run on page load (VERY IMPORTANT FIX)
-window.addEventListener("load", revealOnScroll);
+revealElements.forEach((el) => {
+    observer.observe(el);
+});

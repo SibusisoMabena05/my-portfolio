@@ -398,8 +398,8 @@ button:hover {
 }
 .reveal {
     opacity: 0;
-    transform: translateY(40px);
-    transition: all 0.8s ease;
+    transform: translateY(50px);
+    transition: all 1s ease;
 }
 
 .reveal.active {
